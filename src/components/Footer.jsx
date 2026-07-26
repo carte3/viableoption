@@ -37,7 +37,7 @@ export default function Footer() {
 
       <div className="wrap foot-bottom">
         <span>© {new Date().getFullYear()} Viable Option Pty Ltd. All rights reserved.</span>
-        <span>Municipal Financial Advisory</span>
+        <span>Financial and Management Consultants</span>
       </div>
     </footer>
   )

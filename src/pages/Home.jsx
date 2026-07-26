@@ -18,7 +18,7 @@ export default function Home() {
         <div className="hero-dots" />
         <div className="wrap hero-in">
           <span className="eyebrow light">Viable Option</span>
-          <h1>Professional financial advisory and accounting for stability, compliance, and long-term growth.</h1>
+          <h1>Financial and Management Consulting for stability, compliance, and long-term growth.</h1>
           <p className="sub">Viable Option provides professional financial advisory and accounting services for municipalities, government entities, financial institutions and businesses across South Africa.</p>
           <div className="hero-cta">
             <Link className="btn primary" to="/contact">Book a consultation</Link>
@@ -41,7 +41,7 @@ export default function Home() {
           <div className="sec-head center">
             <span className="eyebrow">Who we support</span>
             <h2>Trusted advisory across the public and private sectors</h2>
-            <p>We partner with institutions that need clarity, compliance and a credible path back to financial health.</p>
+            <p>We partner with institutions that need clarity, scaling up, process optimization, compliance and a credible path back to financial health.</p>
           </div>
           <div className="grid support-grid">
             {SUPPORT.map((s, i) => (

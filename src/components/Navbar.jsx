@@ -12,7 +12,7 @@ export default function Navbar() {
           <Logo />
           <div className="bt">
             <b>Viable Option Pty Ltd</b>
-            <span>Municipal Financial Advisory</span>
+            <span>Financial and Management Consultants</span>
           </div>
         </Link>
 

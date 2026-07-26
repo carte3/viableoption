@@ -18,7 +18,7 @@ export const NAV = [
 export const SUPPORT = [
   { icon: 'building', title: 'Municipalities', text: 'Turnaround, recovery planning, audit outcome improvement and MFMA-aligned financial management.' },
   { icon: 'gov', title: 'Government entities', text: 'Governance, compliance and control enhancement for public-sector institutions and agencies.' },
-  { icon: 'bank', title: 'Financial institutions & businesses', text: 'Corporate advisory, accounting, taxation and data-driven insight for private-sector clients.' },
+  { icon: 'bank', title: 'Financial institutions & businesses', text: 'Corporate advisory,strategy, process optimisation, accounting, taxation and data-driven insight for private-sector clients.' },
 ]
 
 export const STEPS = [
@@ -118,7 +118,7 @@ export const TEAM_MEMBERS = [
 ]
 
 export const CONTACT = {
-  email: 'info@viableoption.co.za',
+  email: 'masengu.consult@gmail.com',
   landline: '+27 11 764 1314',
   cell: '+27 71 872 2865',
   office: 'Roodeport, Johannesburg',
