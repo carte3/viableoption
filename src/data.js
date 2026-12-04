@@ -118,7 +118,7 @@ export const TEAM_MEMBERS = [
 ]
 
 export const CONTACT = {
-  email: 'masengu.consult@gmail.com',
+  email: 'info@viableoption.co.za',
   landline: '+27 11 764 1314',
   cell: '+27 71 872 2865',
   office: 'Roodeport, Johannesburg',

@@ -19,8 +19,8 @@ export default function Team() {
             <div className="ph"><span className="mono">GM</span></div>
           </SafeImg>
           <div className="team-body">
-            <span className="eyebrow">Managing Director</span>
             <h2 className="team-name">{MD.name}</h2>
+            <span className="eyebrow">Managing Director</span>
             <div className="role">{MD.role}</div>
             <p>{MD.bio}</p>
             <div className="tag-row">{MD.tags.map((t, i) => <span key={i}>{t}</span>)}</div>
