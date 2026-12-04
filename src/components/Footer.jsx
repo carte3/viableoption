@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="foot-brand">
           <Logo dark />
           <b>Viable Option</b>
-          <p>Consulting services to municipalities. Supporting municipalities, government entities and institutions across South Africa.</p>
+          <p>Viable Option is a consulting firm serving both public and private sector clients. We support municipalities, government entities, and institutions throughout South Africa, while also providing strategic consulting services to businesses in the private sector.</p>
         </div>
 
         <div className="foot-col">
