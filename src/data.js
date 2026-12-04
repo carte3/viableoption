@@ -83,7 +83,6 @@ export const APPROACH = ['Diagnostic Assessment', 'Strategy Co-Creation', 'Imple
 
 export const MD = {
   name: 'George Masengu',
-  role: 'Senior Finance & Institutional Turnaround Strategist',
   bio: 'A results-driven Managing Director with over 15 years of leadership experience in public finance, municipal turnaround strategies, corporate banking, financial recovery, audit-outcome improvement, and revenue and budget management. He combines finance qualifications with machine-learning knowledge and a strong command of MFMA, PFMA, GRAP and IFRS compliance, banking, risk management and stakeholder leadership.',
   tags: ['Public finance', 'Municipal turnaround', 'Corporate banking', 'Financial recovery', 'Audit improvement', 'Revenue & budget', 'MFMA · PFMA · GRAP · IFRS', 'Machine learning'],
   highlights: [
